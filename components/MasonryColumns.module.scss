@@ -1,0 +1,21 @@
+// Blank Canvas: the artist bio (text) sits above the artist quote (image) in
+// the right-hand stack. Below 1024px the bio sizes to its text (see
+// .mobileFitContent in Columns.module.scss), so it must not shrink inside the
+// fixed-height stack, or its top and bottom padding gets cut off.
+@media screen and (max-width: 1024px) {
+	.fitText {
+		flex-shrink: 0;
+	}
+}
+
+// Phones stack every column, so the stack grows with the bio and the quote
+// keeps a height of its own instead of filling what the bio leaves over.
+@media screen and (max-width: 599.95px) {
+	.textStack {
+		height: auto !important;
+	}
+
+	.textStackMedia {
+		height: 440px !important;
+	}
+}

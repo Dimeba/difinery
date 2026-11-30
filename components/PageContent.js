@@ -120,7 +120,10 @@ const PageContent = ({ content, slug, nested = false }) => {
 					case 'masonryColumns':
 						return (
 							<Fragment key={section.sys.id}>
-								<MasonryColumns content={section.fields.columns} />
+								<MasonryColumns
+									content={section.fields.columns}
+									textOnMobile={slug === 'blank-canvas'}
+								/>
 								{/* Blank Canvas: article cards under the featured artist */}
 								{slug === 'blank-canvas' && <ArticleCards />}
 							</Fragment>
