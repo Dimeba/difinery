@@ -765,7 +765,11 @@ const ProductOptionAccordion = ({
 					: undefined
 			}
 		>
-			<div className={styles.variantButtonsContainer}>
+			<div
+				className={`${styles.variantButtonsContainer} ${
+					isCustomShape || isShapeOption ? styles.shapeButtons : ''
+				}`}
+			>
 				{isCustomShape ? (
 					// Custom Shape buttons
 					availableShapes

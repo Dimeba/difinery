@@ -200,6 +200,12 @@
 	}
 }
 
+// Diamond shape icons sit flush with the bottom of the accordion, which
+// clips its overflow, so the last pixel row of each outline was cut off.
+.shapeButtons {
+	padding-bottom: 4px;
+}
+
 .inputContainer {
 	display: grid !important;
 	grid-template-columns: repeat(2, 1fr);
