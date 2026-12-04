@@ -200,10 +200,12 @@
 	}
 }
 
-// Diamond shape icons sit flush with the bottom of the accordion, which
-// clips its overflow, so the last pixel row of each outline was cut off.
+// Diamond shape icons are drawn right up to their box, and the accordion
+// around them clips its overflow, so outlines touching its edge lost their
+// last pixel column or row (first icon of each row, and the bottom row).
+// A little room on the sides and below keeps every outline whole.
 .shapeButtons {
-	padding-bottom: 4px;
+	padding: 0 2px 4px;
 }
 
 .inputContainer {

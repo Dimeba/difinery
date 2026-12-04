@@ -497,7 +497,7 @@ const CharmNecklace = ({ product, initialGold }) => {
 										<div className={charmStyles.field}>
 										<p className={charmStyles.optionLabel}>Diamond shape</p>
 										<div
-											className={`${styles.variantButtonsContainer} ${charmStyles.shapeRow}`}
+											className={`${styles.variantButtonsContainer} ${charmStyles.shapeRow} ${styles.shapeButtons}`}
 										>
 											{availableShapes.map(shape => {
 												const selected =
